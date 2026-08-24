@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3f6f66">
+<meta name="description" content="Facilitador de reservas do Gran Cookies.">
+<title>Gran Cookies • Reservas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-decoration" aria-hidden="true">
+  <span class="star s1">☆</span><span class="star s2">✦</span><span class="star s3">☆</span>
+  <span class="heart h1">♡</span><span class="heart h2">♡</span>
+</div>
+
+<div class="app">
+  <header class="top">
+    <div class="brand-lockup">
+      <div class="eyebrow">GRAN COOKIES</div>
+      <div class="brand">Reservas <span>de cookies</span></div>
+      <div class="subbrand">Facilitador de pedidos</div>
+    </div>
+    <div class="header-line"></div>
+    <div class="hero">
+      <div class="hero-small">RESERVAS ABERTAS</div>
+      <h1>Seu pedido,<br><em>reservado com facilidade.</em></h1>
+      <p>Escolha os sabores disponíveis e envie sua reserva em poucos cliques.</p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="deadline">
+      <div class="deadline-icon">!</div>
+      <div>
+        <strong>IMPORTANTE</strong>
+        <span>Pedidos devem ser feitos até <b>17h</b>.</span>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h2>Sabores disponíveis</h2>
+      <small id="countLabel"></small>
+    </div>
+
+    <div id="products"></div>
+  </main>
+</div>
+
+<div class="bottom">
+  <button class="cartbtn" onclick="openCart()">
+    <span>Ver reserva (<span id="cartCount">0</span>)</span>
+    <span id="cartTotal">R$ 0,00 ›</span>
+  </button>
+</div>
+
+<div class="overlay" id="cartOverlay" onclick="backdrop(event,'cartOverlay')">
+  <div class="sheet">
+    <div class="sheethead">
+      <div>
+        <div class="sheet-kicker">GRAN COOKIES • RESERVA</div>
+        <h2>Sua reserva</h2>
+      </div>
+      <button class="x" onclick="closeModal('cartOverlay')">×</button>
+    </div>
+
+    <div class="reservation-banner">
+      <span class="reservation-dot"></span>
+      <div>
+        <strong>Sua reserva de cookies</strong>
+        <small>Seu pedido será enviado para confirmação pelo WhatsApp.</small>
+      </div>
+    </div>
+
+    <div id="cartLines"></div>
+
+    <div class="total">
+      <span>Total</span>
+      <span id="sheetTotal">R$ 0,00</span>
+    </div>
+
+    <div class="field">
+      <label>Como você deseja receber?</label>
+      <div class="choice">
+        <button id="reservationBtn" onclick="setMode('Reserva')">Reserva</button>
+        <button id="pickupBtn" class="active" onclick="setMode('Retirada')">Retirada</button>
+      </div>
+    </div>
+
+    <div id="deliveryFields">
+      <div class="field"><label>Endereço da reserva</label><input id="address" placeholder="Rua, número, bairro"></div>
+      <div class="field"><label>Complemento</label><input id="complement" placeholder="Casa, apartamento, referência..."></div>
+    </div>
+
+    <div id="freeDeliveryNotice" class="free-delivery" style="display:none">
+      Pedidos com 3 ou mais cookies em um raio de 1,5km tem ENTREGA GRATUITA
+    </div>
+
+    <div class="field">
+      <label>Forma de pagamento</label>
+      <div class="payment-grid">
+        <button id="pixBtn" onclick="setPayment('Pix')">Pix</button>
+        <button id="creditBtn" onclick="setPayment('Cartão de crédito')">Cartão de crédito</button>
+        <button id="debitBtn" onclick="setPayment('Cartão de débito')">Cartão de débito</button>
+        <button id="cashBtn" onclick="setPayment('Dinheiro')">Dinheiro</button>
+      </div>
+    </div>
+
+    <div id="changeField" class="field" style="display:none">
+      <label>Troco para quanto?</label>
+      <input id="changeFor" inputmode="decimal" placeholder="Ex.: R$ 50,00">
+    </div>
+
+    <div class="field">
+      <label>Seu nome</label>
+      <input id="customerName" placeholder="Como podemos te chamar?">
+    </div>
+
+    <div class="field">
+      <label>Seu WhatsApp</label>
+      <input id="customerPhone" inputmode="tel" placeholder="(16) 99999-9999">
+    </div>
+
+    <div class="field">
+      <label>Observações</label>
+      <textarea id="notes" placeholder="Alguma observação sobre sua reserva?"></textarea>
+    </div>
+
+    <button class="primary" onclick="sendWhatsApp()">
+      ENVIAR RESERVA PELO WHATSAPP
+    </button>
+  </div>
+</div>
+
+<script src="cardapio.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
