@@ -1,0 +1,20 @@
+FOTOS - GRAN COOKIES
+
+Coloque nesta pasta as fotos dos produtos e informe o caminho no campo "imagem" do produto, dentro do cardapio.js.
+Exemplo:
+  imagem: "imagens/kinder-bueno.webp",
+
+O nome e a extensao precisam ser iguais aos do arquivo enviado (maiusculas e minusculas contam).
+Voce tambem pode usar um link direto para uma imagem online.
+
+Para o site abrir rapido no celular:
+  - use fotos quadradas, bem iluminadas, com o produto centralizado;
+  - tamanho ideal: cerca de 900 x 900 px;
+  - formato WebP ou JPG, de preferencia com menos de 150 KB (squoosh.app converte e reduz de graca).
+
+Enquanto nao houver foto, o cardapio mostra um icone provisorio.
+
+Outros arquivos desta pasta (nao apague):
+  logo-640.webp, logo-160.webp  -> logo usado na abertura, na capa e no rodape
+  drip.svg                      -> detalhe de chocolate derretido da capa
+  og-image.jpg                  -> imagem que aparece quando o link do site e compartilhado
