@@ -1,20 +1,13 @@
-FOTOS - GRAN COOKIES
+FOTOS DOS COOKIES - GRAN COOKIES
 
-Coloque nesta pasta as fotos dos produtos e informe o caminho no campo "imagem" do produto, dentro do cardapio.js.
-Exemplo:
-  imagem: "imagens/kinder-bueno.webp",
+Coloque nesta pasta os arquivos de imagem dos cookies (de preferência JPG ou PNG).
 
-O nome e a extensao precisam ser iguais aos do arquivo enviado (maiusculas e minusculas contam).
-Voce tambem pode usar um link direto para uma imagem online.
+Para vincular uma foto, abra cardapio.js e preencha o campo imagem do sabor.
+Exemplo para Kinder Bueno:
+  imagem: "imagens/kinder-bueno.jpg",
 
-Para o site abrir rapido no celular:
-  - use fotos quadradas, bem iluminadas, com o produto centralizado;
-  - tamanho ideal: cerca de 900 x 900 px;
-  - formato WebP ou JPG, de preferencia com menos de 150 KB (squoosh.app converte e reduz de graca).
+O nome e a extensão precisam corresponder exatamente ao arquivo enviado.
+Você também pode usar um link direto para uma imagem online.
 
-Enquanto nao houver foto, o cardapio mostra um icone provisorio.
-
-Outros arquivos desta pasta (nao apague):
-  logo-640.webp, logo-160.webp  -> logo usado na abertura, na capa e no rodape
-  drip.svg                      -> detalhe de chocolate derretido da capa
-  og-image.jpg                  -> imagem que aparece quando o link do site e compartilhado
+Sugestão: use fotos quadradas, bem iluminadas, com o cookie centralizado.
+Enquanto não houver uma foto configurada, o cardápio mostra um ícone provisório de cookie.
